@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JM Website</title>
+</head>
+
+<body bgcolor="#EAF4FF" text="#202020" link="blue" vlink="purple" alink="red">
+
+    <!-- HEADER AND LOGO -->
+    <center>
+        <table width="90%" border="0" cellpadding="12" bgcolor="#123B63">
+            <tr>
+                <td align="center">
+                    <!-- Replace logo.png with your own image filename -->
+                    <img src="logo 2.png" alt="My Website Logo" width="100" height="100">
+                    <h1><font color="white">JM WEBSITE</font></h1>
+                    <p><font color="white">Learning HTML: A Beginner's Webpage</font></p>
+                </td>
+            </tr>
+        </table>
+    </center>
+
+    <br>
+
+    <!-- NAVIGATION LINKS -->
+    <center>
+        <a href="#about">About Me</a> |
+        <a href="#schedule">My Schedule</a> |
+        <a href="#hobbies">My Hobbies</a> |
+        <a href="#registration">Registration Form</a> |
+        <a href="#links">Useful Links</a>
+    </center>
+
+    <hr width="90%">
+
+    <!-- 1. HEADINGS AND TEXT FORMATTING -->
+    <h2 id="about" align="center">1. ABOUT ME</h2>
+    <p align="center">
+        Hello! My name is <b>JEFER MATOGUINA</b>.
+        "Hello! I’m Jefer Matoguina, a Computer and ICT Teacher here at Caldwell Adventist Academy. 
+      <p align="center">   
+	I earned my Bachelor of Science in Information Technology and later took up my Professional Education Certificate (PEC) to pursue my passion for teaching. 
+      </p> 
+
+    </p>
+    <p align="center">
+         For the past 15 years, I’ve had the privilege of helping students build confidence with technology, understand how computers shape our world, 
+           and develop practical digital skills they can carry into the future."
+    </p>
+
+    <hr width="90%">
+
+    <!-- 2. TABLE -->
+    <h2 id="schedule" align="center">2. MY CLASS SCHEDULE</h2>
+    <center>
+        <table border="1" cellpadding="10" cellspacing="0" width="70%">
+            <tr bgcolor="#B9D9F2">
+                <th>SUBJECT</th>
+                <th>TIME</th>
+                <th>ROOM</th>
+            </tr>
+            <tr>
+                <td>ICT</td>
+                <td>8:00 AM</td>
+                <td>Computer Laboratory</td>
+            </tr>
+            <tr>
+                <td>Mathematics</td>
+                <td>9:00 AM</td>
+                <td>Room  A</td>
+            </tr>
+            <tr>
+                <td>Science</td>
+                <td>10:00 AM</td>
+                <td>Room B</td>
+            </tr>
+        </table>
+    </center>
+
+    <hr width="90%">
+
+    <!-- 3. ORDERED AND UNORDERED LISTS -->
+    <h2 id="hobbies" align="center">3. MY HOBBIES AND FAVORITE SUBJECTS</h2>
+    <table width="80%" align="center" border="0" cellpadding="8">
+        <tr>
+            <td width="50%" valign="top">
+                <h3>My Hobbies (Unordered List)</h3>
+                <ul>
+                    <li>Playing online games</li>
+                    <li>Reading books</li>
+                    <li>Watching movies</li>
+                    <li>Playing sports</li>
+                </ul>
+            </td>
+            <td width="50%" valign="top">
+                <h3>My Favorite Subjects (Ordered List)</h3>
+                <ol>
+                    <li>ICT</li>
+                    <li>Science</li>
+                    <li>Mathematics</li>
+                    <li>English</li>
+                </ol>
+            </td>
+        </tr>
+    </table>
+
+    <hr width="90%">
+
+    <!-- 4. HTML FORM -->
+    <h2 id="registration" align="center">4. STUDENT REGISTRATION FORM</h2>
+    <center>
+        <form onsubmit="event.preventDefault(); document.getElementById('formMessage').innerHTML='Thank you! Your sample form was submitted in this browser only.';">
+            <table border="1" cellpadding="8" cellspacing="0" width="70%">
+                <tr>
+                    <td><label for="fullname">Full Name:</label></td>
+                    <td><input type="text" id="fullname" name="fullname" size="35" maxlength="60" required></td>
+                </tr>
+                <tr>
+                    <td><label for="age">Age:</label></td>
+                    <td><input type="number" id="age" name="age" min="1" max="120" required></td>
+                </tr>
+                <tr>
+                    <td>Gender:</td>
+                    <td>
+                        <input type="radio" id="male" name="gender" value="Male">
+                        <label for="male">Male</label>
+                        <input type="radio" id="female" name="gender" value="Female">
+                        <label for="female">Female</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Hobbies:</td>
+                    <td>
+                        <input type="checkbox" id="reading" name="hobby" value="Reading">
+                        <label for="reading">Reading</label>
+                        <input type="checkbox" id="gaming" name="hobby" value="Gaming">
+                        <label for="gaming">Gaming</label>
+                        <input type="checkbox" id="sports" name="hobby" value="Sports">
+                        <label for="sports">Sports</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td><label for="grade">Grade Level:</label></td>
+                    <td>
+                        <select id="grade" name="grade">
+                            <option value="">Select Grade</option>
+                            <option>Grade 7</option>
+                            <option>Grade 8</option>
+                            <option>Grade 9</option>
+                            <option>Grade 10</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td><label for="comments">Comments:</label></td>
+                    <td><textarea id="comments" name="comments" rows="4" cols="30"></textarea></td>
+                </tr>
+                <tr>
+                    <td colspan="2" align="center">
+                        <input type="submit" value="Submit Form">
+                        <input type="reset" value="Clear Form">
+                    </td>
+                </tr>
+            </table>
+            <p id="formMessage"></p>
+        </form>
+    </center>
+
+    <hr width="90%">
+
+    <!-- 5. HYPERLINKS -->
+    <h2 id="links" align="center">5. USEFUL WEBSITE LINKS</h2>
+    <center>
+        <p><a href="https://www.google.com" target="_blank" rel="noopener">Visit Google</a></p>
+        <p><a href="https://www.youtube.com" target="_blank" rel="noopener">Visit YouTube</a></p>
+        <p><a href="mailto:student@example.com">Send an Email</a></p>
+        <p><a href="#top">Back to Top</a></p>
+    </center>
+
+    <hr width="90%">
+
+    <!-- 6. TEXT COLOR AND FONT EXAMPLES -->
+    <h2 align="center">6. MORE TEXT FORMATTING</h2>
+    <center>
+        <p><b>This sentence is bold.</b></p>
+        <p><i>This sentence is italic.</i></p>
+        <p><u>This sentence is underlined.</u></p>
+        <p><font color="red" size="5" face="Arial">This text is red, larger, and Arial.</font></p>
+        <p><font color="#006400">This text is dark green.</font></p>
+    </center>
+
+    <hr width="90%">
+
+    <!-- FOOTER -->
+    <center>
+        <p><b>Created by: Jefer Matoguina</b></p>
+        <p>Basic HTML Activity 2</p>
+        <p><small>HTML learning activity</small></p>
+    </center>
+
+</body>
+</html>
